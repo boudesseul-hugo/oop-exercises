@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Files written by the demos
+orders-*.csv
+sales_report.*
